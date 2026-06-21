@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Lauren 👋
+
+Infrastructure & observability engineer. I like making systems legible — clean
+pipelines, sensible defaults, and dashboards that actually answer the question.
+
+- 🛠️  Mostly working in **Go**, **Python**, and **Terraform**
+- 📊  Into observability-as-code, platform reliability, and home-lab networking
+- 🌱  Always sharpening: reading code well, reviewing thoughtfully
 
 <!--
-**hashildy/hashildy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Edit this freely — this file renders on your GitHub profile at github.com/hashildy.
+Ideas: pinned projects, a short "what I'm up to" line, contact links, or
+GitHub stats cards (e.g. github-readme-stats).
 -->
